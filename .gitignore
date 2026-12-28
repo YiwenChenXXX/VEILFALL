@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+RESUME.md
+node_modules/
+*.log
+towns.png
